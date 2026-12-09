@@ -137,6 +137,7 @@ Offers marked "Limited time" can expire, so grab those first.
 | Google Ads Certifications | Google Skillshop | Free Search, Display, Video and Measurement certifications | [Link](https://skillshop.withgoogle.com/) | 1 year |
 | Google Analytics Certification (GA4) | Google Skillshop | Free proctored GA4 certification | [Link](https://skillshop.withgoogle.com/) | 1 year |
 | Fundamentals of Digital Marketing | Google Skillshop | Free certified course, roughly 30-40 hours | [Link](https://skillshop.withgoogle.com/) | Unlimited |
+| Fundamentals of Digital Marketing | Digital Scholar | Beginner digital marketing training with a provider-issued certificate under the advertised free offer | [Link](https://digitalscholar.in/free-digital-marketing-course-with-certificates/) | Limited time (provider does not show an end date) |
 | HubSpot Academy Certifications | HubSpot | 100% free courses, exams and shareable digital badges | [Link](https://academy.hubspot.com/) | Unlimited |
 | Semrush Academy | Semrush | Free exams with downloadable personalized certificates | [Link](https://www.semrush.com/academy/) | Unlimited |
 | Salesforce Trailhead | Salesforce | Free hands-on badges and Superbadges | [Link](https://trailhead.salesforce.com/) | Unlimited |
